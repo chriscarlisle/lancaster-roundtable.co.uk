@@ -4,7 +4,12 @@
     <option name="autoReloadType" value="ALL" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="2397a386-57da-432d-b1d3-006ae0ca18aa" name="Changes" comment="Update Sleigh route times and add Westfield sponsor" />
+    <list default="true" id="2397a386-57da-432d-b1d3-006ae0ca18aa" name="Changes" comment="Update Sleigh route times and add Westfield sponsor">
+      <change afterPath="$PROJECT_DIR$/images/SleighSupport/RouteSponsors/StationGarage.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.claude/launch.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/santas-sleigh.html" beforeDir="false" afterPath="$PROJECT_DIR$/santas-sleigh.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,6 +38,65 @@
     <commands />
     <urls />
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.000117097670816" />
+      <entry key="MS500" value="1.1640038641716535" />
+      <entry key="S2" value="1.780092241706661" />
+      <entry key="S5" value="2.295189570179836" />
+      <entry key="S10" value="2.592271017926456" />
+      <entry key="S30" value="2.8491325021723206" />
+      <entry key="S60" value="2.922499362813824" />
+      <entry key="M2" value="2.960716844907985" />
+      <entry key="M5" value="2.9841567347147215" />
+      <entry key="M10" value="2.9920565207203706" />
+      <entry key="M15" value="2.9946994789554444" />
+      <entry key="M30" value="2.9973473020272543" />
+      <entry key="H1" value="2.9986730410211595" />
+      <entry key="H2" value="2.999336367933658" />
+      <entry key="H4" value="2.999668145812743" />
+      <entry key="D1" value="2.9999446856687753" />
+      <entry key="W1" value="2.999992097822875" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="5.342865827995635E-61" />
+      <entry key="MS500" value="8.821752183773545E-13" />
+      <entry key="S2" value="9.691448971541196E-4" />
+      <entry key="S5" value="0.06230967490414072" />
+      <entry key="S10" value="0.24961905957706987" />
+      <entry key="S30" value="0.6296403923853535" />
+      <entry key="S60" value="0.7934988294795107" />
+      <entry key="M2" value="0.8907855126120487" />
+      <entry key="M5" value="0.9547930697877945" />
+      <entry key="M10" value="0.9771351338416783" />
+      <entry key="M15" value="0.9846980684651098" />
+      <entry key="M30" value="0.9923195394957766" />
+      <entry key="H1" value="0.9961523676103852" />
+      <entry key="H2" value="0.9980743297021446" />
+      <entry key="H4" value="0.9990367008784736" />
+      <entry key="D1" value="0.9998393856678126" />
+      <entry key="W1" value="0.9999770535158387" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.727075002099933" />
+      <entry key="MS500" value="1.0933777406287355" />
+      <entry key="S2" value="1.7541761066993948" />
+      <entry key="S5" value="2.3359638402372664" />
+      <entry key="S10" value="2.817777197908282" />
+      <entry key="S30" value="3.461814437898101" />
+      <entry key="S60" value="3.7055897413483563" />
+      <entry key="M2" value="3.845724317981666" />
+      <entry key="M5" value="3.9364874013564415" />
+      <entry key="M10" value="3.9679340505767504" />
+      <entry key="M15" value="3.9785531852530145" />
+      <entry key="M30" value="3.989241657302133" />
+      <entry key="H1" value="3.9946120613238407" />
+      <entry key="H2" value="3.997303834628474" />
+      <entry key="H4" value="3.9986513677797535" />
+      <entry key="D1" value="3.9997751515943607" />
+      <entry key="W1" value="3.999967876928351" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7,
   &quot;fromUser&quot;: false
@@ -42,38 +106,44 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;JavaScript Debug.santas-sleigh.html.executor&quot;: &quot;Run&quot;,
-    &quot;JavaScript Debug.sleigh-beacon.html.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/ethanclayton/PycharmProjects/lancaster-roundtable.co.uk/images/SleighMaps&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JavaScript Debug.santas-sleigh.html.executor": "Run",
+    "JavaScript Debug.sleigh-beacon.html.executor": "Run",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "main",
+    "javascript.preferred.runtime.type.id": "node",
+    "junie.onboarding.icon.badge.shown": "true",
+    "last_opened_file_path": "/Users/ethanclayton/Development/LancasterRoundTable",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/images/SleighMaps" />
       <recent name="$PROJECT_DIR$/images/Tablers" />
       <recent name="$PROJECT_DIR$/images/RTLogos" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/images/SleighSupport/RouteSponsors" />
+    </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -103,6 +173,8 @@
       <workItem from="1795284952708" duration="4461000" />
       <workItem from="1795477918456" duration="37000" />
       <workItem from="1795534370317" duration="166000" />
+      <workItem from="1796170525032" duration="538000" />
+      <workItem from="1796171126280" duration="385000" />
     </task>
     <task id="LOCAL-00001" summary="Clean up and optimize image assets: remove unused Tabler images, update SleighSupport and Area34 visuals, and add new favicon.">
       <option name="closed" value="true" />
