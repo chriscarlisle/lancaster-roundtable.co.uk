@@ -701,7 +701,7 @@
                 });
         }
 
-        routes.forEach((route, i) => {
+        routes.forEach((route) => {
             const tab = document.createElement('button');
             tab.type = 'button';
             tab.className = 'route-tab';
@@ -709,8 +709,9 @@
             tab.addEventListener('click', () => showRoute(route, tab));
             tabsEl.appendChild(tab);
             routeTabButtons[route.id] = tab;
-            if (i === 0) showRoute(route, tab);
         });
+        // Which tab opens first is picked by date further down, once
+        // ROUTE_SCHEDULE (which holds the dates) has been defined.
     }
 
     if (SLEIGH_ROUTES.length) {
@@ -829,6 +830,21 @@
     }
 
     renderRouteSchedule(ROUTE_SCHEDULE);
+
+    // Open the map on tonight's route, or the next one coming up if Santa
+    // isn't out tonight. Uses each route's `dateISO` (visitor's local date),
+    // so the right route shows automatically as the season goes on. Once
+    // every route has been, it falls back to the first route.
+    function pickDefaultRouteId() {
+        const now = new Date();
+        const today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+        const upcoming = ROUTE_SCHEDULE.find(r => r.dateISO >= today && routeTabButtons[r.id]);
+        return upcoming ? upcoming.id : SLEIGH_ROUTES[0].id;
+    }
+
+    if (SLEIGH_ROUTES.length) {
+        routeTabButtons[pickDefaultRouteId()].click();
+    }
 
     // Address Lookup — geocodes what the visitor types, then finds whichever
     // route's path passes closest to them. Works well here because each
